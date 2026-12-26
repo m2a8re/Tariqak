@@ -1,3 +1,5 @@
+**[🌐 Portfolio](https://mariam-salem.vercel.app/#tariqak)** · [GitHub profile](https://github.com/m2a8re) · [All case studies](https://github.com/m2a8re/case-studies)
+
 # Tariqak
 An intercity mobility app designed around two journeys: driver and passenger.
 
